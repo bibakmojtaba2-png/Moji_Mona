@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090608">
+<title>You & Me ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&family=Caveat:wght@400;500;600&display=swap');
+:root{--bg:#090608;--red:#9d1833;--rose:#d8a5ad;--paper:#d8ceca;--muted:#b9a8aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#281016 0,#10090c 38%,#050505 100%);color:#f5e9e8;font-family:Vazirmatn,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.10;z-index:8;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E")}
+main{width:min(100%,760px);margin:auto;padding:14px 14px 65px}
+.hero{position:relative;min-height:330px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;margin-bottom:20px;background:linear-gradient(0deg,rgba(0,0,0,.78),rgba(0,0,0,.22)),url('assets/sunset-memory.jpg') center 45%/cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#090608 0%,transparent 48%,rgba(0,0,0,.2))}
+.hero-content{position:relative;z-index:1;padding:35px 12px}.eyebrow{font-size:10px;letter-spacing:3px;color:#e5c7cb}
+h1{font:500 clamp(54px,12vw,84px) Caveat,cursive;margin:8px 0;color:#f4dddd;text-shadow:0 4px 22px #000}
+.hero p{font-size:13px;color:#f1dfe0;margin:0}.floating{position:absolute;z-index:2;color:#a51e3b;font-size:34px;animation:float 4s ease-in-out infinite}.f1{top:18px;left:18px}.f2{right:20px;bottom:24px;animation-delay:1s}
+@keyframes float{50%{transform:translateY(-8px) rotate(7deg)}}
+.section{text-align:center;margin:35px 0 18px}.script{font:500 37px Caveat,cursive;color:#ddaeb5}.sub{font-size:12px;color:var(--muted);margin-top:3px}
+.torn{padding:8px;background:linear-gradient(140deg,#e3d8d3,#78676a);clip-path:polygon(1% 2%,5% 0,10% 2%,15% 0,20% 2%,25% 0,30% 2%,35% 0,40% 2%,45% 0,50% 2%,55% 0,60% 2%,65% 0,70% 2%,75% 0,80% 2%,85% 0,90% 2%,95% 0,100% 2%,99% 98%,94% 100%,89% 98%,84% 100%,79% 98%,74% 100%,69% 98%,64% 100%,59% 98%,54% 100%,49% 98%,44% 100%,39% 98%,34% 100%,29% 98%,24% 100%,19% 98%,14% 100%,9% 98%,4% 100%,0 98%)}
+.eye-photo{display:block;width:100%;height:150px;object-fit:cover;filter:grayscale(1) contrast(1.1);background:#21191b}
+.caption{text-align:center;font:italic 25px Caveat,cursive;color:#e2c2c5;margin:10px 0}
+.heartline{text-align:center;color:#9c2a41;font-size:23px;letter-spacing:10px;margin:28px 0}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:15px;align-items:start}
+figure{margin:0;background:#171014;padding:8px 8px 13px;box-shadow:0 12px 30px #0009;transform:rotate(-1deg)}
+figure:nth-child(even){transform:rotate(1.2deg);margin-top:23px}
+figure img{display:block;width:100%;height:245px;object-fit:cover;filter:grayscale(.72) contrast(1.04);background:#211719}
+figcaption{font:22px Caveat,cursive;text-align:center;color:#dfbdc1;padding-top:7px}
+.feature{margin:20px 0;background:#120b0e;border:1px solid #4d2630;padding:8px}
+.feature img{width:100%;display:block;max-height:470px;object-fit:cover;filter:saturate(.75)}
+.audio{margin:0 auto;max-width:540px;padding:19px;border:1px solid #60303b;background:linear-gradient(135deg,#1b0d12,#090708);box-shadow:0 15px 40px #0009}
+.audiohead{display:flex;align-items:center;gap:13px}.album{width:65px;height:65px;display:grid;place-items:center;flex:0 0 65px;background:radial-gradient(circle at 35% 30%,#a12846,#210b13 72%);font-size:30px}
+.a-title{font-weight:600}.a-sub{font-size:12px;color:#bba7aa}audio{width:100%;margin-top:17px;accent-color:#a82a43}
+.note{text-align:center;font-size:12px;color:#bda9aa;margin-top:9px}
+.message{text-align:center;padding:24px 18px;border-top:1px solid #48232d;border-bottom:1px solid #48232d;background:linear-gradient(90deg,transparent,#170c10,transparent)}
+.message p{font-size:14px;line-height:2.2;color:#ead9d9;margin:0}.signature{font:35px Caveat,cursive;color:#d99ca7;margin-top:12px}
+footer{text-align:center;color:#806f72;font-size:11px;margin-top:32px}
+@media(min-width:600px){.hero{min-height:420px}.gallery{gap:22px}figure img{height:330px}.eye-photo{height:205px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main>
+<header class="hero">
+ <span class="floating f1">✿</span><span class="floating f2">♡</span>
+ <div class="hero-content"><div class="eyebrow">A LITTLE PLACE JUST FOR YOU</div><h1>You &amp; Me</h1><p>یه گوشه کوچیک از دنیای من برای تو</p></div>
+</header>
+<div class="section"><div class="script">I think about you...</div><div class="sub">بعضی حس‌ها رو نمی‌شه با چند تا کلمه گفت</div></div>
+<div class="torn"><img class="eye-photo" src="assets/eyes-strip.jpg" alt="چشم‌ها"></div>
+<div class="caption">your eyes, my favorite view ♡</div>
+<div class="heartline">♡ ───── ♡ ───── ♡</div>
+<div class="section"><div class="script">Our little memories</div><div class="sub">چند قاب از لحظه‌های قشنگ</div></div>
+<section class="gallery">
+ <figure><img src="assets/bridge-memory.jpg" alt="خاطره کنار پل"><figcaption>one beautiful night</figcaption></figure>
+ <figure><img src="assets/sunset-memory.jpg" alt="خاطره غروب"><figcaption>somewhere with you</figcaption></figure>
+ <figure><img src="assets/night-walk.jpg" alt="قدم زدن شبانه"><figcaption>little moments</figcaption></figure>
+ <figure><img src="assets/portrait-one.jpg" alt="عکس یادگاری"><figcaption>your lovely smile</figcaption></figure>
+ <figure><img src="assets/portrait-two.jpg" alt="عکس یادگاری"><figcaption>my favorite person</figcaption></figure>
+ <figure><img src="assets/childhood-memory.jpg" alt="خاطره قدیمی"><figcaption>a tiny memory ♡</figcaption></figure>
+</section>
+<div class="feature"><img src="assets/eyes-art.png" alt="طرح هنری چشم‌ها"></div>
+<div class="feature"><img src="assets/mona-moji-art.png" alt="طرح یادگاری مونا و موجی"></div>
+<div class="section"><div class="script">A voice for you</div><div class="sub">یه پیام کوچیک با صدای خودم</div></div>
+<section class="audio">
+ <div class="audiohead"><div class="album">♡</div><div><div class="a-title">یه حرف از ته دلم</div><div class="a-sub">A little message · just for you</div></div></div>
+ <audio controls preload="none"><source src="my-voice.mp3" type="audio/mpeg">مرورگر شما از پخش صدا پشتیبانی نمی‌کند.</audio>
+ <div class="note">فایل صدای ضبط‌شده را با نام my-voice.mp3 کنار index.html قرار بده</div>
+</section>
+<div class="section"><div class="script">One last thing...</div></div>
+<section class="message"><p>این صفحه شاید کوچیک باشه<br>ولی با کلی ذوق و فکر برای تو ساخته شده<br>امیدوارم هر بار دیدیش لبخند بزنی</p><div class="signature">You &amp; Me ♡</div></section>
+<footer>made with care · just for you</footer>
+</main>
+</body></html>
